@@ -39,7 +39,7 @@ Ora che abbiamo un percorso di indice di base che i nostri utenti possono raggiu
 Supponiamo di creare un'applicazione in cui archiviare i libri. Il nostro modello che viene memorizzato nel nostro database potrebbe essere simile al file books.json che trovi qui sotto
 
 crea il file books.json
-```javascript
+```json
 {
   "books": [
     {
