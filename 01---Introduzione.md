@@ -8,7 +8,7 @@ Il primo passo per far funzionare questa applicazione è installare Flask
 
 Ora per ricontrollare per vedere se abbiamo Flask installato sulle nostre macchine, eseguiremo il comando:
 
-`flask --version`
+`flask --version`  -->
 ![flask](https://user-images.githubusercontent.com/45386801/125648461-0e415ffc-ebc7-470a-a359-1fcfedc393da.png)
 
 creiamo un nuovo file chiamato main.py
@@ -33,7 +33,28 @@ if __name__ == "__main__":
     app.run()
 ```
 
-Verifica che l'applicazione funzioni `python main.py`
+### Verifica che l'applicazione funzioni `python main.py`
+
+Ora che abbiamo un percorso di indice di base che i nostri utenti possono raggiungere, ora introdurremo un endpoint REST nella nostra applicazione.
+Supponiamo di creare un'applicazione in cui archiviare i libri. Il nostro modello che viene memorizzato nel nostro database potrebbe essere simile a questo:
+
+```javascript
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Harry Potter and the Goblet of Fire",
+      "author": "J.K. Rowling",
+      "isbn": "1512379298"
+    },
+    {
+      "id": 2,
+      "title": "Lord of the Flies",
+      "author": "William Golding",
+      "isbn": "0399501487"
+    }
+  ]
+}```
 
 
 
