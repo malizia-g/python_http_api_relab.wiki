@@ -36,8 +36,9 @@ if __name__ == "__main__":
 ### Verifica che l'applicazione funzioni `python main.py`
 
 Ora che abbiamo un percorso di indice di base che i nostri utenti possono raggiungere, ora introdurremo un endpoint REST nella nostra applicazione.
-Supponiamo di creare un'applicazione in cui archiviare i libri. Il nostro modello che viene memorizzato nel nostro database potrebbe essere simile a questo:
+Supponiamo di creare un'applicazione in cui archiviare i libri. Il nostro modello che viene memorizzato nel nostro database potrebbe essere simile al file books.json che trovi qui sotto
 
+crea il file books.json
 ```javascript
 {
   "books": [
@@ -56,6 +57,15 @@ Supponiamo di creare un'applicazione in cui archiviare i libri. Il nostro modell
   ]
 }```
 
+Aggiungi una nuova route `/books`
+
+```python
+# Annotation that allows the function to be hit at the specific URL (/books).
+@app.route("/books")
+# Generic Python functino that returns books.json
+def books():
+    return send_file('books.json')
+```
 
 
 [riferimenti](https://ichi.pro/it/codificare-un-api-rest-con-python-131083657413905)
