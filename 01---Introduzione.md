@@ -68,5 +68,6 @@ def books():
     return send_file('books.json')
 ```
 
+Verifica che funzioni chiamando l'applicazione alla pagina
 
 [riferimenti](https://ichi.pro/it/codificare-un-api-rest-con-python-131083657413905)
