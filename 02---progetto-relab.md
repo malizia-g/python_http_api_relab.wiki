@@ -33,12 +33,12 @@ mongo = PyMongo(app)
 def index():
     return "Hello world!"
 
-# Questa route effettua una find() su tutto il DB
+# Questa route effettua una find() su tutto il DB (si limita ai primi 100 risultati)
 @app.route('/addresses', methods=['GET'])
 def get_all_addresses():
     mil4326WKT = mongo.db.Mil4326WKT
     output = []
-    for s in mil4326WKT.find():
+    for s in mil4326WKT.find().limit(100):
         output.append(s['INDIRIZZO'])
     return jsonify({'result': output})
 
@@ -58,4 +58,19 @@ if __name__ == "__main__":
 ## Esercizio
 
 Modifica la route in modo che visualizzi la route e il tipo di riscaldamento (CI_VETTORE)
+
+es.
+```javascript
+{
+"result": [
+"NULL|NULL",
+"viale monza 299|Gas naturale",
+"Viale Monza 299|Gas naturale",
+"Via Livraghi 6|Gas naturale",
+"Via Privata Alfredo Soffredini 20|Gas naturale",
+"Via Livraghi 6|Gas naturale",
+"Via Giovanni Livraghi 6|Gas naturale",
+"via Bolama 7|Gas naturale",
+....
+```
 
