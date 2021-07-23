@@ -8,7 +8,7 @@
 ```
 pip install Flask-PyMongo
 pip install Flask
-?pip install dnspython <- da controllare
+pip install dnspython # per risolvere l'indirizzo del db
 npm install -g --force nodemon
 ```
 
@@ -128,5 +128,113 @@ Verifica che l'aggregazione funzioni
 
 
 ## Trasformare i dati in GeoJson
+Dato che google maps legge il formato GeoJson, dobbiamo convertire i nostri dati nel formato richiesto
+
+Installa e importa queste due librerie
+```
+import geojson
+import shapely.wkt
+```
+
+modifica la route avgs come segue
+
+```python
+@app.route('/avgs', methods=['GET'])
+def get_all_stars():
+    mil4326WKT = mongo.db.MilWKT4326
+    output = []
+
+    match = {
+        '$match': {
+            'EP_H_ND': {
+                '$gt': 0
+            }
+        }
+    }
+    group = {
+        '$group': {
+            '_id': {
+                'SEZ': '$SEZ',
+                'WKT': '$WKT'
+            },
+            'AVG': {
+                '$avg': '$EP_H_ND'
+            },
+            'SUM': {
+                '$sum': '$EP_H_ND'
+            }
+        }
+    }
+    limit = {
+        '$limit' : 10
+    }
+    
+    for s in mil4326WKT.aggregate([match, group, limit]):
+        g1= shapely.wkt.loads(s['_id']['WKT'])
+        g2 = geojson.Feature(geometry=g1, 
+        properties={'id':s['_id']['SEZ'], 'media':s['AVG'], 'somma':s['SUM'], 'sezione':s['_id']['SEZ']}) 
+        output.append(g2);                 
+    return jsonify({'result': output})
+```
+
+Verifica che funzioni
+```json
+{
+"result": [
+{
+"geometry": {
+"coordinates": [
+[
+[
+9.150242,
+45.470207
+],
+[
+9.15049,
+45.470368
+],
+[
+9.150891,
+45.470079
+],
+[
+9.150448,
+45.469766
+],
+[
+9.14991,
+45.469417
+],
+[
+9.148939,
+45.470153
+],
+[
+9.149678,
+45.470634
+],
+[
+9.150242,
+45.470207
+]
+]
+],
+"type": "Polygon"
+},
+"properties": {
+"id": "3892",
+"media": 131.6515,
+"sezione": "3892",
+"somma": 2633.0299999999997
+},
+"type": "Feature"
+},
+```
+
+#### Spiegone del codice
+![spiegone](https://user-images.githubusercontent.com/45386801/126773251-5d9c4f42-a57a-45c8-b4a5-76ca1a12431e.jpg)
+
+
+
 
 
