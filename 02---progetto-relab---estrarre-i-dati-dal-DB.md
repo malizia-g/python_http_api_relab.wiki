@@ -110,28 +110,31 @@ Testa che tutto funzioni (dovresti ottenere una lista tipo quella sotto)
 }
 ```
 
-A questo punto vogliamo ottenere solo i vettori energetici di una particolare zona. In MongoDb è possibile passare alla funzione find il valore da cercare
-![sezfilter](https://user-images.githubusercontent.com/45386801/126802957-25face50-e786-4b0a-a31b-6704eac6f8b7.jpg)
+A questo punto vogliamo ottenere solo i vettori energetici di una particolare foglio. In MongoDb è possibile passare alla funzione find il valore da cercare
+![immagine_2021-07-23_174306](https://user-images.githubusercontent.com/45386801/126807266-94b181ef-7530-4025-aa61-dbc9fd24e591.png)
 
 Useremo le route di flask per ricercare una particolare sezione specificata nell'URL. 
-
-![immagine_2021-07-23_172245](https://user-images.githubusercontent.com/45386801/126804308-74e2521f-e90b-425f-bd53-31240ca79748.png)
+![table](https://user-images.githubusercontent.com/45386801/126806929-e673995b-952d-48c5-b4c6-0a37533f9f4c.gif)
 
 Modifica la route ci_vettore come segue
 
 ```python
-@app.route('/ci_vettore/<sez>', methods=['GET'])
-def get_vettore(sez):
+@app.route('/ci_vettore/<foglio>', methods=['GET'])
+def get_vettore(foglio):
     mil4326WKT = mongo.db.MilWKT4326
     output = []
     query = {
-        "SEZ" : sez
+        "SEZ" : foglio
     }
     for s in mil4326WKT.find(query).limit(100):
         output.append(s['CI_VETTORE'])
     return jsonify({'result': output})
 ```
+![immagine_2021-07-23_175621](https://user-images.githubusercontent.com/45386801/126809038-4172cc98-5a4f-4ea2-b64e-51ef801b3b3c.png)
 
 ### Rispondi alle seguenti domande
-5. A cosa corrisponde il codice find({"SEZ":sez}) in SQL?
+5. A cosa corrisponde il codice `find({"SEZ":sez})` in SQL?
 6. Come si crea una variabile che conterrà il valore specificato nell'URL del browser?
+
+## Formattare e ottenere tutti i dati del DB
+
