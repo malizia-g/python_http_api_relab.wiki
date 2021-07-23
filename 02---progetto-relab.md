@@ -9,7 +9,9 @@
 pip install Flask-PyMongo
 pip install Flask
 ?pip install dnspython <- da controllare
+npm install -g --force nodemon
 ```
+
 
 ```python
 # main.py
@@ -36,7 +38,7 @@ def index():
 # Questa route effettua una find() su tutto il DB (si limita ai primi 100 risultati)
 @app.route('/addresses', methods=['GET'])
 def get_all_addresses():
-    mil4326WKT = mongo.db.Mil4326WKT
+    mil4326WKT = mongo.db.MilWKT4326
     output = []
     for s in mil4326WKT.find().limit(100):
         output.append(s['INDIRIZZO'])
@@ -48,6 +50,10 @@ if __name__ == "__main__":
     app.run()
 
 ```
+
+### Avvia il progetto con nodemon
+nodemon è una libreria che riavvia il progetto ogni volta che effettui una modifica
+`nodemon main.py`
 
 ### Rispondi alle seguenti domande 
 1. Come si raggiunge uno specifica collection su MongoDB?
@@ -74,11 +80,53 @@ es.
 ....
 ```
 
-###Aggregazioni in MongoDB
+### Aggregazioni in MongoDB
 
-##Esercizio 
-Scrivi la query SQL per ottenere la media e il totale dei consumi raggruppata per ogni zona catastale 
+## Esercizio 
+Scrivi la query SQL per ottenere la media e il totale dei consumi (EP_H_ND) raggruppata per ogni zona catastale 
 
 In MongoDb la stessa query si scrive attraverso le aggregazioni
 
 ![Immagine 2021-07-23 105140](https://user-images.githubusercontent.com/45386801/126758979-6351988f-dc2f-4196-bf2a-dac5a99144d7.jpg)
+
+Crea dunque la seguente route
+
+```python
+@app.route('/avgs', methods=['GET'])
+def get_all_stars():
+    mil4326WKT = mongo.db.MilWKT4326
+    output = []
+
+    group = {
+        '$group': {
+            '_id': {
+                'SEZ': '$SEZ',
+                'WKT': '$WKT'
+            },
+            'AVG': {
+                '$avg': '$EP_H_ND'
+            },
+            'SUM': {
+                '$sum': '$EP_H_ND'
+            }
+        }
+    }
+
+    for s in mil4326WKT.aggregate([group]):
+        output.append({'somma': s['SUM'], 'media': s['AVG'],
+                      'WKT': s['_id']['WKT'], 'SEZ': s['_id']['SEZ']})
+    return jsonify({'result': output})
+```
+Verifica che l'aggregazione funzioni
+
+![results](https://user-images.githubusercontent.com/45386801/126760212-974a76c7-4417-4b41-9b5a-f3a37b2f85c2.jpg)
+
+### Rispondi alle seguenti domande
+5. Cosa contiene la variabile group? In che formato è rappresentata l'aggregazione?
+6. Cosa contiene la variabile di ciclo s?
+7. Con la notazione s['AVG'] otteniamo la media dei campi EP_H_ND, per quale motivo?
+
+
+## Trasformare i dati in GeoJson
+
+
