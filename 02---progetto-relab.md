@@ -1,0 +1,61 @@
+# progetto relab 
+(vedi branch relab)
+
+## TODO: scopo e descrizione del progetto
+
+## Installazione delle dipendenze
+
+```
+pip install Flask-PyMongo
+pip install Flask
+?pip install dnspython <- da controllare
+```
+
+```python
+# main.py
+
+from flask import Flask
+from flask import jsonify
+from flask import request
+from flask_pymongo import PyMongo
+# pip install dnspython
+
+app = Flask(__name__)
+
+# Strinfa di connessione al DB
+app.config["MONGO_URI"] = "mongodb+srv://studente:studente@relab.rytr6.mongodb.net/ReLab?retryWrites=true&w=majority"
+
+mongo = PyMongo(app)
+
+# Annotation that allows the function to be hit at the specific URL.
+@app.route("/")
+# Generic Python functino that returns "Hello world!"
+def index():
+    return "Hello world!"
+
+# Questa route effettua una find() su tutto il DB
+@app.route('/addresses', methods=['GET'])
+def get_all_addresses():
+    mil4326WKT = mongo.db.Mil4326WKT
+    output = []
+    for s in mil4326WKT.find():
+        output.append(s['INDIRIZZO'])
+    return jsonify({'result': output})
+
+# Checks to see if the name of the package is the run as the main package.
+if __name__ == "__main__":
+    # Runs the Flask application only if the main.py file is being run.
+    app.run()
+
+```
+
+### Rispondi alle seguenti domande 
+1. Come si raggiunge uno specifica collection su MongoDB?
+2. Che tipo di struttura dati ritorna una find? (nota che è un oggetto ciclabile)
+3. La variabile s contiene ogni cella dell'iterazione del ciclo. Che tipo di struttura dati contiene la variabile s? (nota che può essere acceduta con la notazione []
+4. Se dovessi ottenere altri dati oltre all'indirizzo come faresti?
+
+## Esercizio
+
+Modifica la route in modo che visualizzi la route e il tipo di riscaldamento (CI_VETTORE)
+
