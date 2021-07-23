@@ -177,7 +177,7 @@ def get_all_stars():
     return jsonify({'result': output})
 ```
 
-Verifica che funzioni
+Verifica che funzioni...dovresti ottenere una lista di geojson (vedi esempio qui sotto)
 ```json
 {
     "result": [
@@ -228,7 +228,9 @@ Verifica che funzioni
                 "somma": 2633.0299999999997
             },
             "type": "Feature"
-        }
+        },
+        
+        .... altri 10 risultati
     ]
 }
 ```
