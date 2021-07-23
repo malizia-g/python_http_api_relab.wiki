@@ -173,7 +173,7 @@ def get_all_stars():
         g1= shapely.wkt.loads(s['_id']['WKT'])
         g2 = geojson.Feature(geometry=g1, 
         properties={'id':s['_id']['SEZ'], 'media':s['AVG'], 'somma':s['SUM'], 'sezione':s['_id']['SEZ']}) 
-        output.append(g2);                 
+        output.append(g2)                 
     return jsonify({'result': output})
 ```
 
@@ -230,7 +230,7 @@ Verifica che funzioni...dovresti ottenere una lista di geojson (vedi esempio qui
             "type": "Feature"
         },
         
-        .... altri 10 risultati
+        .... altri dieci risultati
     ]
 }
 ```
