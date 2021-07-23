@@ -241,5 +241,8 @@ Verifica che funzioni...dovresti ottenere una lista di geojson (vedi esempio qui
 
 ### Rispondi alle seguenti domande
 8. Considerando la nuova aggregazione, sono state aggiunte le variabili match e limit a cosa servono secondo te?
+9. Come si converte un dato da WKT a geometry?
+10. Come si crea un nuovo oggetto GeoJson?
+11. Cosa contiene il campo properties dell'oggetto GeoJson?
 
 
