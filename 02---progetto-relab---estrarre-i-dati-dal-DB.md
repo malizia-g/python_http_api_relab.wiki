@@ -80,7 +80,7 @@ es.
 ```
 
 ## Passare parametri tramite URL
-A questo punto vogliamo creare una route che restituisca tutti vettori energetici di una particolare sezione
+A questo punto vogliamo creare una route che restituisca tutti vettori energetici di un particolare foglio per poi visualizzarli sulla mappa
 
 ![pasted image 0](https://user-images.githubusercontent.com/45386801/126801248-e0a61a6b-b3bd-41f5-9baf-204bba993c91.png)
 
@@ -161,3 +161,6 @@ def get_vettore(foglio):
         )
     return jsonify({'result': output})
 ```
+
+### Esercizio
+Crea una route "ci_vettore/sezione/<sezione>" che visualizzi i dati in base alla sezione
