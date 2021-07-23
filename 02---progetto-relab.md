@@ -239,6 +239,7 @@ Verifica che funzioni...dovresti ottenere una lista di geojson (vedi esempio qui
 ![spiegone](https://user-images.githubusercontent.com/45386801/126773251-5d9c4f42-a57a-45c8-b4a5-76ca1a12431e.jpg)
 
 
-
+### Rispondi alle seguenti domande
+8. Considerando la nuova aggregazione, sono state aggiunte le variabili match e limit a cosa servono secondo te?
 
 
