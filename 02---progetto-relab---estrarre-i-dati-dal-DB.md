@@ -130,7 +130,7 @@ def get_vettore(foglio):
         output.append(s['CI_VETTORE'])
     return jsonify({'result': output})
 ```
-![immagine_2021-07-23_175621](https://user-images.githubusercontent.com/45386801/126809038-4172cc98-5a4f-4ea2-b64e-51ef801b3b3c.png)
+![immagine_2021-07-23_180547](https://user-images.githubusercontent.com/45386801/126810235-f8580c3e-b9c1-424c-8315-608b5573ff87.png)
 
 ### Rispondi alle seguenti domande
 5. A cosa corrisponde il codice `find({"FOGLIO":foglio})` in SQL?
