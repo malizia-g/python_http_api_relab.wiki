@@ -132,3 +132,6 @@ def get_vettore(sez):
     return jsonify({'result': output})
 ```
 
+### Rispondi alle seguenti domande
+5. A cosa corrisponde il codice find({"SEZ":sez}) in SQL?
+6. Come si crea una variabile che conterrà il valore specificato nell'URL del browser?
