@@ -57,7 +57,7 @@ if __name__ == "__main__":
 
 ## Esercizio
 
-Modifica la route in modo che visualizzi la route e il tipo di riscaldamento (CI_VETTORE)
+Modifica la route in modo che visualizzi l'indirizzo e il tipo di riscaldamento (CI_VETTORE)
 
 es.
 ```javascript
@@ -74,3 +74,11 @@ es.
 ....
 ```
 
+###Aggregazioni in MongoDB
+
+##Esercizio 
+Scrivi la query SQL per ottenere la media e il totale dei consumi raggruppata per ogni zona catastale 
+
+In MongoDb la stessa query si scrive attraverso le aggregazioni
+
+![Immagine 2021-07-23 105140](https://user-images.githubusercontent.com/45386801/126758979-6351988f-dc2f-4196-bf2a-dac5a99144d7.jpg)
