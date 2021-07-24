@@ -18,3 +18,6 @@ Il progetto è stato svolto in due versioni.
 > * [[LAB] - Estrarre dati da MongoDB](https://github.com/malizia-g/python_http_api_relab/wiki/02-.-Estrarre-i-dati-dal-DB)
 #### Front end
 > * [[LAB] - Aggiornare il client Angular](https://docs.google.com/document/d/1eexJynY1kLbqBcZl21v3RMhhUBew3-_qYL0FDTK45h8/)
+
+#### Front end + back end
+> * [[LAB] - Interrogazioni con coordinate] (https://docs.google.com/document/d/1-CbWseBaN51qgnskxz-fymieHdKuifo31KtLLZNgl-k)
