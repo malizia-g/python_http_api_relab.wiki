@@ -1,1 +1,20 @@
-Welcome to the python_http_api wiki!
+# Rogetto ReLab
+
+Il seguente progetto nasce da un PCTO svolto in collaborazione con il politecnico di Milano. 
+Può essere visto come un'introduzione allo sviluppo software fullstack oppure come un ripasso di conoscenze già acquisite
+
+Il progetto è stato svolto in due versioni.
+## [Versione 1 - MSSQL - NODE - ANGULAR](https://drive.google.com/drive/u/0/folders/1JUiclrp8Wclr_cA5Hm7R-J1_4b9OnZXM)
+
+## Versione 2 - MOngoDB - Python - Angular
+#### Front end
+> * [[LAB] - Introducing AGM Library](https://docs.google.com/document/d/1pFxi986c--DqyHX9c1k0UI1OuDEgZonbqetlnNtTivg)
+> * [[LAB] - Display objects on Map](https://docs.google.com/document/d/1xrh2m3kkMwDzMQw7Ayq1gPV-lFudS8BO-glmLbRXEXw)
+> * [[VER] - Test su AGM (da finire) ](https://docs.google.com/forms/d/1EChlL_VlZbHFz7vF2RcIVYwuLj-YVi0SncrV7U2DC8g)
+> * [[TEO] - Il Formato GeoJson](https://docs.google.com/document/d/1fr119Bu9x5Mga1Na26A_vke4A9ZusdT1C7Up8nQlvGs/)
+> * [[LAB] - GeoJson e AGM](https://docs.google.com/document/d/1FqeUYHCqR_N0O02Jx0Qvcodf7slPi0ci25aooJQg7jo)
+#### Back end
+> * [[LAB] - Http Api con Python](https://github.com/malizia-g/python_http_api_relab/wiki/01---Introduzione-:--HTTP-API-con-python)
+> * [[LAB] - Estrarre dati da MongoDB](https://github.com/malizia-g/python_http_api_relab/wiki/02-.-Estrarre-i-dati-dal-DB)
+#### Front end
+> * [[LAB] - Aggiornare il client Angular](https://docs.google.com/document/d/1eexJynY1kLbqBcZl21v3RMhhUBew3-_qYL0FDTK45h8/)
