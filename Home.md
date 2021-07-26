@@ -9,7 +9,7 @@ Può essere visto come un'introduzione allo sviluppo software fullstack oppure c
 Il progetto è stato svolto in due versioni.
 ## [Versione 1 - MSSQL - NODE - ANGULAR](https://drive.google.com/drive/u/0/folders/1JUiclrp8Wclr_cA5Hm7R-J1_4b9OnZXM)
 
-## Versione 2 - MOngoDB - Python - Angular
+## Versione 2 - MongoDB - Python - Angular
 #### Front end
 > * [[LAB] - Introducing AGM Library](https://docs.google.com/document/d/1pFxi986c--DqyHX9c1k0UI1OuDEgZonbqetlnNtTivg)
 > * [[LAB] - Display objects on Map](https://docs.google.com/document/d/1xrh2m3kkMwDzMQw7Ayq1gPV-lFudS8BO-glmLbRXEXw)
