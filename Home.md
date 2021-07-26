@@ -3,6 +3,9 @@
 Il seguente progetto nasce da un PCTO svolto in collaborazione con il politecnico di Milano. 
 Può essere visto come un'introduzione allo sviluppo software fullstack oppure come un ripasso di conoscenze già acquisite
 
+## Presentazione del progetto
+[Presentazione](https://docs.google.com/presentation/d/1dKAC8_Ir4E21QYD3shtuJ4xiiOY9i056TN-2ea2ND5A)
+
 Il progetto è stato svolto in due versioni.
 ## [Versione 1 - MSSQL - NODE - ANGULAR](https://drive.google.com/drive/u/0/folders/1JUiclrp8Wclr_cA5Hm7R-J1_4b9OnZXM)
 
