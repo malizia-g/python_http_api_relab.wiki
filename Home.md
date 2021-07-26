@@ -21,3 +21,9 @@ Il progetto è stato svolto in due versioni.
 
 #### Front end + back end
 > * [[LAB] - Interrogazioni con coordinate](https://docs.google.com/document/d/1-CbWseBaN51qgnskxz-fymieHdKuifo31KtLLZNgl-k)
+
+#### Back end
+> * [[LAB] - Aggregazioni di dati](https://github.com/malizia-g/python_http_api_relab/wiki/03.-ReLab---Aggregazioni)
+
+#### Front end
+> * [[LAB] - Aggiornare il client Angular](https://docs.google.com/document/d/1lKmLft1zNO-CkyXFUZW7kLyatdgoxKk2IuZi9Cc3dNs/edit#)
