@@ -19,11 +19,11 @@ Il progetto è stato svolto in due versioni.
 #### Back end
 > * [[LAB] - Http Api con Python](https://github.com/malizia-g/python_http_api_relab/wiki/01---Introduzione-:--HTTP-API-con-python)
 > * [[LAB] - MongoDB Atlas](https://docs.google.com/document/d/1kB4kdyPuzkC_T-H_Qyj0HBVReI9Dfb9wZfGXHH02M4o)
-> * [[LAB] - Estrarre dati da MongoDB](https://github.com/malizia-g/python_http_api_relab/wiki/02-.-Estrarre-i-dati-dal-DB)
-#### Front end
-> * [[LAB] - Aggiornare il client Angular](https://docs.google.com/document/d/1eexJynY1kLbqBcZl21v3RMhhUBew3-_qYL0FDTK45h8/)
+> * [[LAB] - Importare dati su Mongo](https://docs.google.com/document/d/173-bZM-y47qnVIPENxmgBbBnLQt1qIwY2MNSH7LHfMM/)
+> * [[LAB] - Estrarre dati da MongoDB con python](https://github.com/malizia-g/python_http_api_relab/wiki/02-.-Estrarre-i-dati-dal-DB)
 
 #### Front end + back end
+> * [[LAB] - Aggiornare il client Angular](https://docs.google.com/document/d/1eexJynY1kLbqBcZl21v3RMhhUBew3-_qYL0FDTK45h8/)
 > * [[LAB] - Interrogazioni con coordinate](https://docs.google.com/document/d/1-CbWseBaN51qgnskxz-fymieHdKuifo31KtLLZNgl-k)
 
 #### Back end
