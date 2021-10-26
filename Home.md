@@ -18,6 +18,7 @@ Il progetto è stato svolto in due versioni.
 > * [[LAB] - GeoJson e AGM](https://docs.google.com/document/d/1FqeUYHCqR_N0O02Jx0Qvcodf7slPi0ci25aooJQg7jo)
 #### Back end
 > * [[LAB] - Http Api con Python](https://github.com/malizia-g/python_http_api_relab/wiki/01---Introduzione-:--HTTP-API-con-python)
+> * [[LAB] - MongoDB Atlas](https://docs.google.com/document/d/1kB4kdyPuzkC_T-H_Qyj0HBVReI9Dfb9wZfGXHH02M4o)
 > * [[LAB] - Estrarre dati da MongoDB](https://github.com/malizia-g/python_http_api_relab/wiki/02-.-Estrarre-i-dati-dal-DB)
 #### Front end
 > * [[LAB] - Aggiornare il client Angular](https://docs.google.com/document/d/1eexJynY1kLbqBcZl21v3RMhhUBew3-_qYL0FDTK45h8/)
