@@ -71,4 +71,21 @@ def books():
 
 Verifica che funzioni chiamando l'applicazione alla pagina
 
+### Esercitazione Backend
+
+Crea un nuovo progetto python e un nuovo progetto Angular
+
+* Scegli un argomento a piacere, di cui puoi trovare delle statistiche interessanti in formato csv e delle immagini.
+*>  es: https://www.kaggle.com/datasets/justinas/nba-players-data
+
+* Trasforma il csv (usa solo le prime 10 righe) in json con qualche tool online oppure a mano
+* Fai in modo che sia possibile scaricare il file json dalla route /all
+* Crea una route /random che ritorni un solo elemento scelto a casao [Come scegliere elementi a acaso](https://gist.github.com/malizia-g/024404b5f37cef339e1c8efcccdf392e)
+* Crea una route che riceva come parametro un elemento specifico (ad esempio il cognome di un giocatore di basket) e ritorni solo il JSON associato a quell'elemento [come inserire una variabile nell'url (Manuale di Flask)](https://flask.palletsprojects.com/en/2.3.x/quickstart/#variable-rules)
+
+### Esrcitazione Frontend 
+
+Realizza un'interfaccia Angualr che renda fruibili i dati delle HTTP-API realizzate in python
+
+
 [riferimenti](https://ichi.pro/it/codificare-un-api-rest-con-python-131083657413905)
